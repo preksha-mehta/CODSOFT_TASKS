@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="music-player">
+
+        <h2>🎵 Music Player</h2>
+
+        <!-- Album Cover -->
+<img src="images/songbackground.jpg" id="cover" alt="Album Cover">
+<h3 id="title">Apna Bana Le</h3>
+
+<p id="artist">Arijit Singh, Pritam</p>
+
+        <!-- Audio -->
+        <audio id="audio"></audio>
+
+        <!-- Progress -->
+        <div class="progress-container">
+            <span id="current-time">0:00</span>
+
+            <input
+                type="range"
+                id="progress"
+                value="0"
+                min="0"
+                max="100">
+
+            <span id="duration">0:00</span>
+        </div>
+
+        <!-- Controls -->
+        <div class="controls">
+
+            <button id="prev">
+                <i class="fa-solid fa-backward-step"></i>
+            </button>
+
+            <button id="play">
+                <i class="fa-solid fa-play"></i>
+            </button>
+
+            <button id="next">
+                <i class="fa-solid fa-forward-step"></i>
+            </button>
+
+        </div>
+        <div class="footer">
+    ❤️ Feel the <span>Music</span>. Live the Moment. ❤️
+</div>
+
+        <!-- Volume -->
+        <div class="volume">
+
+            <button id="mute">
+                <i class="fa-solid fa-volume-high"></i>
+            </button>
+
+            <input
+                type="range"
+                id="volume"
+                min="0"
+                max="100"
+                value="100">
+
+        </div>
+
+        <!-- Playlist -->
+        <div class="playlist">
+
+            <h3>Playlist</h3>
+
+            <ul id="playlist">
+    <li>🎵 Apna Bana Le - Arijit Singh, Pritam</li>
+    <li>🎵 Tu Chahiye - Atif Aslam</li>
+    <li>🎵 Arz Kiya Hai - Anuv Jain</li>
+</ul>
+
+        </div>
+
+    </div>
+
+</div>
+<div class="footer">
+
+    <p>Designed & Developed by <strong>Preksha Mehta❤️</strong></p>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,3 @@
+This project does not include audio files due to copyright restrictions.
+
+To use this music player, add your own MP3 files to this folder and update the filenames in script.js if needed.
