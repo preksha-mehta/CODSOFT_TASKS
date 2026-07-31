@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Blog Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">MyBlog</div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#blogs">Blogs</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <input type="text" id="searchInput" placeholder="Search blogs...">
+
+        <button id="darkModeBtn">🌙</button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h1>Welcome to My Blog</h1>
+        <p>Explore the latest articles and insights.</p>
+        <button>Read Featured Post</button>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories">
+        <h2 style="text-align:center; margin-top:40px;">
+            Categories
+        </h2>
+
+        <div class="blog-container">
+
+            <div class="blog-card">
+                <h3 style="padding:20px;">💻 Technology</h3>
+            </div>
+
+            <div class="blog-card">
+                <h3 style="padding:20px;">✈️ Travel</h3>
+            </div>
+
+            <div class="blog-card">
+                <h3 style="padding:20px;">🏥 Health</h3>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog-container" id="blogs">
+
+        <div class="blog-card">
+          <img src="images/blog_1.jpg" alt="Technology">
+            <span class="tag">Technology</span>
+
+            <h3>Future of Artificial Intelligence</h3>
+            <a href="blog1.html" style="margin:15px; display:inline-block;">
+    Read More
+</a>
+
+            <p>
+                Discover how AI is transforming industries
+                and improving everyday life.
+            </p>
+
+            <small>31 July 2026</small>
+        </div>
+
+        <div class="blog-card">
+           <img src="images/blog_2.jpg" alt="Travel">
+            <span class="tag">Travel</span>
+
+            <h3>Top Places To Visit</h3>
+            <a href="blog2.html" style="margin:15px; display:inline-block;">
+    Read More
+</a>
+
+            <p>
+                Explore beautiful destinations around
+                the world and plan your next trip.
+            </p>
+
+            <small>30 July 2026</small>
+        </div>
+
+        <div class="blog-card">
+           <img src="images/blog_3.jpg" alt="Health">
+            <span class="tag">Health</span>
+
+            <h3>Healthy Lifestyle Tips</h3>
+            <a href="blog3.html" style="margin:15px; display:inline-block;">
+    Read More
+</a>
+
+            <p>
+                Simple habits that can improve your
+                physical and mental well-being.
+            </p>
+
+            <small>28 July 2026</small>
+        </div>
+
+    </section>
+
+    <!-- Load More -->
+    <div class="load-more">
+        <button id="loadMore">Load More</button>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" style="text-align:center; padding:40px;">
+        <h2>Contact Us</h2>
+        <p>Email: myblog@gmail.com</p>
+        <p>Phone: +91 9876543210</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 MyBlog | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+```
